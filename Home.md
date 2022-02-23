@@ -28,8 +28,6 @@ module.exports = {
 
 #### Write some code
 
-By 
-
 ```html
 <p>
   Get all the SVG icons you need to a font icons CSS,
