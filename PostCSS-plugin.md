@@ -19,7 +19,7 @@ module.exports = {
 }
 ```
 
-#### Add a CSS entry point
+#### CSS entry point
 
 To let iconsauce builds, it needs a css entrypoint with a special `at-rule` inside:
 
