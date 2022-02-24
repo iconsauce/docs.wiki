@@ -1,6 +1,12 @@
-#### Welcome to the docs wiki!
+#### Welcome to the wiki!
 
 Iconsauce is a CSS build tool that ensures a tiny CSS font icon build, which keeps only the glyphs used by your code.
+
+#### Installation
+
+```
+npm i --save-dev @iconsauce/core
+```
 
 #### Config
 
