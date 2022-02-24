@@ -1,4 +1,4 @@
-Iconsauce can be used directly via it's CLI.
+Iconsauce can be used directly via it's npm CLI.
 
 ```
 iconsauce --config path/to/iconsauce.config.js --output path/to/iconsauce.css
