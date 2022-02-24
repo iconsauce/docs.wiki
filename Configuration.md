@@ -1,0 +1,15 @@
+#### Configuration properties
+
+Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and should be placed in the root of your project.
+
+| Property        | Type                  | Default         | Description    |
+|-----------------|-----------------------|-----------------|----------------|
+| `content`       | `string[]`            | `[]`            | Accepts an array of [glob patterns][fast-glob] that should points to your code files where icons are supposed to be shown. |
+| `fontSize`      | `string`              | `24px`          | The `font-size` set for the CSS icon font.  |
+| `fontFamily`    | `string`              | `iconsauce`     | The `@font-face` and `font-family` set for the CSS icon font.  |
+| `plugin`        | `IconsaucePlugin[]`   | [Default IS plugins][iconsauce-plugin]   | An array of `IconsaucePlugin` [objects][iconsauce-plugin] to gather SVG icons and convert them with your naming conventions.  |
+| `verbose`       | `boolean`              | `false`        | If the terminal should log verbose messages when iconsauce builds.  |
+| `skipWarning`   | `boolean`              | `true`         | If the build process throw an error and stops when an icon is not found. |
+ 
+[fast-glob]: https://www.npmjs.com/package/fast-glob
+[iconsauce-plugin]: https://github.com/iconsauce/docs/wiki/Write-a-plugin
