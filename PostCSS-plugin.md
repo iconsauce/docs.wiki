@@ -35,7 +35,7 @@ At this point, how PostCSS is integrated in yout build system depends on the fra
 * Next
 * Angular
 
-#### CLI command
+#### PostCSS CLI
 
 If you want to use iconsauce from CLI with PostCSS, install an additional dependency:
 
