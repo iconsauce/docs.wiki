@@ -1,7 +1,7 @@
 Iconsauce can be used directly via it's CLI.
 
 ```
-iconsauce --config=path/to/iconsauce.config.js --output=path/to/iconsauce.css
+iconsauce --config path/to/iconsauce.config.js --output path/to/iconsauce.css
 ```
 
 Here you can find a list of flags can be passed to the CLI.
