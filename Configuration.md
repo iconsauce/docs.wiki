@@ -13,7 +13,7 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 
 #### Config example
 
-```
+```js
 module.exports = {
   content: [
     './src/**/*.{tsx,ts,json}',
