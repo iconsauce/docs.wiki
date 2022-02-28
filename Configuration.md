@@ -10,6 +10,22 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 | `plugin`        | `IconsaucePlugin[]`   | [Default IS plugins][iconsauce-plugin]   | An array of `IconsaucePlugin` [objects][iconsauce-plugin] to gather SVG icons and convert them with your naming conventions.  |
 | `verbose`       | `boolean`              | `false`        | If the terminal should log verbose messages when iconsauce builds.  |
 | `skipWarning`   | `boolean`              | `true`         | If the build process throw an error and stops when an icon is not found. |
+
+#### Config example
+
+```
+module.exports = {
+  content: [
+    './src/**/*.{tsx,ts,json}',
+  ],
+  plugin: [
+    require('@iconsauce/material-design-icons-updated'),
+    require('@iconsauce/mdi-svg'),
+    require('@iconsauce/mgg-icons'),
+  ],
+}
+
+```
  
 [fast-glob]: https://www.npmjs.com/package/fast-glob
 [iconsauce-plugin]: https://github.com/iconsauce/docs/wiki/Write-a-plugin
