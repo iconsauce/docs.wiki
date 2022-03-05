@@ -12,7 +12,7 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 | `verbose`       | `boolean`              | `false`        | If the terminal should log verbose messages when iconsauce builds.  |
 | `skipWarning`   | `boolean`              | `true`         | If the build process throw an error and stops when an icon is not found. |
 
-CLI as [additional options][cli] dedicated.
+CLI has [additional options][cli] dedicated.
 
 #### Config example
 
