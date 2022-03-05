@@ -4,7 +4,8 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 
 | Property        | Type                  | Default         | Description    |
 |-----------------|-----------------------|-----------------|----------------|
-| `content`       | `string[]`            | *Required*            | Accepts an array of [glob patterns][fast-glob] that should points to your code files where icons are supposed to be shown. |
+| `center`        | `boolean`             | `false`         | Center the icon in the center of the font gliph. This option is not recommended for pixel perfect icons like Material Icons. |
+| `content`       | `string[]`            | *Required*      | Accepts an array of [glob patterns][fast-glob] that should points to your code files where icons are supposed to be shown. |
 | `fontSize`      | `string`              | `24px`          | The `font-size` set for the CSS icon font.  |
 | `fontFamily`    | `string`              | `iconsauce`     | The `@font-face` and `font-family` set for the CSS icon font.  |
 | `plugin`        | `IconsaucePlugin[]`   | [Default IS plugins][iconsauce-plugin]   | An array of `IconsaucePlugin` [objects][iconsauce-plugin] to gather SVG icons and convert them with your naming conventions.  |
