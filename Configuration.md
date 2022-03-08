@@ -10,7 +10,7 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 | `fontFamily`    | `string`              | `iconsauce`     | The `@font-face` and `font-family` set for the CSS icon font.  |
 | `plugin`        | `IconsaucePlugin[]`   | [Default IS plugins][iconsauce-plugin]   | An array of `IconsaucePlugin` [objects][iconsauce-plugin] to gather SVG icons and convert them with your naming conventions.  |
 | `verbose`       | `boolean`              | `false`        | If the terminal should log verbose messages when iconsauce builds.  |
-| `skipWarning`   | `boolean`              | `true`         | If the build process throw an error and stops when an icon is not found. |
+| `skipWarnings`   | `boolean`              | `true`         | If the build process throw an error and stops when an icon is not found. |
 
 CLI has [additional options][cli] dedicated.
 
@@ -18,14 +18,19 @@ CLI has [additional options][cli] dedicated.
 
 ```js
 module.exports = {
+  center: false,
   content: [
     './src/**/*.{tsx,ts,json}',
   ],
+  fontSize: '24px',
+  fontFamily: 'iconsauce',
   plugin: [
     require('@iconsauce/material-design-icons-updated'),
     require('@iconsauce/mdi-svg'),
     require('@iconsauce/mgg-icons'),
   ],
+  verbose: false,
+  skipWarnings: true,
 }
 
 ```
