@@ -4,7 +4,7 @@ Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and
 
 | Property        | Type                  | Default         | Description    |
 |-----------------|-----------------------|-----------------|----------------|
-| `center`        | `boolean`             | `false`         | It centers the icon in the center of the font gliph. This option is **NOT recommended** for pixel perfect icons like Material Icons, also this, if an icon is not centered for design reasons, it will be centered causing optical unbalancment, be aware of that. |
+| `center`        | `boolean`             | `false`         | It centers the icon in the center of the font gliph. Set `center` to `true` is **NOT recommended** for pixel perfect icons like Material Icons, also this, if an icon is not centered for design reasons, it will be centered causing optical unbalancment, be aware of that. |
 | `content`       | `string[]`            | *Required*      | Accepts an array of [glob patterns][fast-glob] that should points to your code files where icons are supposed to be shown. |
 | `fontSize`      | `string`              | `24px`          | The `font-size` set for the CSS icon font.  |
 | `fontFamily`    | `string`              | `iconsauce`     | The `@font-face` and `font-family` set for the CSS icon font.  |
