@@ -32,3 +32,20 @@ iconsauce --config path/to/iconsauce.config.js --output-dictionary path/to/dicti
 ```bash
 iconsauce --config path/to/iconsauce.config.js --output-svg path/to/svg/
 ```
+
+
+### Yarn
+
+If you are using `yarn`, you can use iconsauce bin directly:
+
+```bash
+iconsauce --config path/to/iconsauce.config.js --output-svg path/to/svg/
+```
+
+### NPM
+
+If you are using `npm`, please install `npx` to let it search for bin locally:
+
+```bash
+npx iconsauce --config path/to/iconsauce.config.js --output-svg path/to/svg/
+```
