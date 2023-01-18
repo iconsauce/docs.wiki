@@ -43,10 +43,18 @@ If you are using `yarn`, you can use iconsauce bin directly:
 iconsauce --config path/to/iconsauce.config.js --output-svg path/to/svg/
 ```
 
-### NPM
+### NPM issues
+
+If you install iconsauce with NPM, the `iconsauce` bin file is not created for some reason, so commands run by NPM do not find it. Currently we are not clear what the reason is.
 
 If you are using `npm`, please install `npx` to let it search for bin locally:
 
 ```bash
 npx iconsauce --config path/to/iconsauce.config.js --output-svg path/to/svg/
+```
+
+Another workaround is to point directly to the bin file:
+
+```bash
+./node_modules/@iconsauce/core/lib/cli.js --config path/to/iconsauce.config.js --output-svg path/to/svg/
 ```
