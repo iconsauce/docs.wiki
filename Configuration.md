@@ -1,6 +1,23 @@
-#### Configuration properties
+### Naming convention
 
-Iconsauce config name is `iconsauce.config.js`, is basically simple to setup and should be placed in the root of your project.
+Naming standard for configuration file:
+
+- `.iconsaucerc.json`
+- `.iconsaucerc.js`
+- `.iconsaucerc.cjs`
+- `.iconsaucerc.mjs`
+- `.config/iconsaucerc`
+- `.config/iconsaucerc.json`
+- `.config/iconsaucerc.js`
+- `.config/iconsaucerc.cjs`
+- `.config/iconsaucerc.mjs`
+- `iconsauce.config.js`
+- `iconsauce.config.cjs`
+- `.iconsauce.config.mjs`
+
+### Configuration properties
+
+Is basically simple to setup and should be placed in the root of your project.
 
 | Property        | Type                  | Default         | Description    |
 |-----------------|-----------------------|-----------------|----------------|
